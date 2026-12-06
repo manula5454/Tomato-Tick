@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 1 | Tier 1 | 11.63h | 2 |
+| Week 1 | Tier 1 | 11.13h | 2 |
 
 ## Contents
 
@@ -78,7 +78,7 @@ Coding was pretty simple, I used old projects to find where the digits should be
 
 ### 2026-12-06: All my parts finally arrived and I had a working soldering station!
 
-**3.5h**
+**3h**
 
 All my parts finally arrived and I had a working soldering station! 
 
