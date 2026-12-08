@@ -8,7 +8,9 @@ Here is the final render of my project!!
 * Pomodoro Timer
 * Quick and Easy digital timer build
 * Exam study help
+## FINAL LOOK AT MY PCB!!!
 
+![TomatoTick PCB](https://github.com/manula5454/Tomato-Tick/blob/4817c4dd835a37e187b2bc6affa5492b42ccc551/image0.jpeg)
 ## Using this repo:
 1. Code is located in [Arduino](Arduino)
 2. Kicad files including libraries, schematics, pcb etc. are located in [PCB](PCB)
